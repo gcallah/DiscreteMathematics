@@ -786,7 +786,7 @@
                     <p class="def">
                         DEFINITION 4
                     </p>
-                     <p>Let <i> X</i> be a random variable on a sample space <i>S</i>. The variance of <i>X</i>, denoted by <i>V(X)</i>, is V(X) =&sum;<sub> s∈S </sub>(X(s) &minus;                               E(X))<sup>2</sup> p(s).</p><p>That is, V (X) is the weighted average of the square of the deviation of <i>X</i>. The standard deviation of <i>X</i>, denoted σ(X), is defined to be</p>
+                     <p>Let <i> X</i> be a random variable on a sample space <i>S</i>. The variance of <i>X</i>, denoted by <i>V(X)</i>, is V(X) =&sum;<sub> s∈S </sub>(X(s) &minus;                               E(X))<sup>2</sup> p(s).</p><p>That is, V (X) is the weighted average of the square of the deviation of <i>X</i>. The <a href="https://gcallah.github.io/statistics/DescribingInterval.html">standard deviation</a> of <i>X</i>, denoted σ(X), is defined to be</p>
                       <p><span style="white-space: nowrap;">&radic;<span style="text-decoration:overline;">&nbsp;V(X)&nbsp;</span></span></p>
                     <p class="def">
                         THEOREM 6
